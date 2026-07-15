@@ -1,0 +1,17 @@
+{
+  "response": [
+    {
+      "datetime": 1784108080,
+      "filename": "YAAP-16-HOMEMADE-asteroids-20260715.zip",
+      "payload": [
+        {
+          "offset": 4930,
+          "FILE_HASH": "YktuhSKupfYAYxPqbhjOEP34d/SYO8ALCNP6qzdrVIo=",
+          "FILE_SIZE": "2136940603",
+          "METADATA_HASH": "4XBphl8GYReDf4j6FL/xoVI2W4d+W+kW9sP93TFVRsc=",
+          "METADATA_SIZE": "175596"
+        }
+      ]
+    }
+  ]
+}
