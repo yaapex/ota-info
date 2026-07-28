@@ -1,1 +1,5 @@
-- Add support for OpenDelta OTA updates
+- Added options for detailed battery stats and notification
+- Added a toggle for better OTG compatibility
+- Added eSIM switcher for supported models
+- Added FeliCa apps for supported models
+- General fixes and improvements
